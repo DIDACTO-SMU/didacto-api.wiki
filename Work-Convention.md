@@ -2,12 +2,12 @@
 1. 운영 브랜치는 master, 개발 브랜치는 develop이다.
 2. 새로운 요구사항에 대한 작업을 시작할 때 Issues 작성한 후, develop에서 브랜치를 분리하여 작업을 시작한다.
 
-3. 이슈의 이름은 아래의 규칙을 따른다.
+3. 이슈의 이름은 아래의 규칙을 따른다. 한글로 작성한다.
 ```
 [FEAT] Some feature add and problem solve
 ```
 
-4. 브랜치의 이름은 아래의 규칙을 따르며 생성한 이슈 번호를 포함시킨다.
+4. 브랜치의 이름은 아래의 규칙을 따르며 생성한 이슈 번호를 포함시킨다. 영어로 작성한다.
 type/Issue Number-Issue Keyword
 example
 ```
@@ -16,14 +16,14 @@ fix/45-lecture-delete
 refactor/17-query-service
 ```
 
-5. 해당 이슈 브랜치 내부에서의 커밋은 메시지에 이슈 번호를 붙인다.
+5. 해당 이슈 브랜치 내부에서의 커밋은 메시지에 이슈 번호를 붙인다. (이슈가 없으면 생략)
 ```
 feat : add some (#3)
 ```
 
-6. 브랜치를 develop에 병합할 때, Pull requests를 날린다. pull requests의 이름은 다음과 같이 명명한다.
+6. 브랜치를 develop에 병합할 때, Pull requests를 날린다. pull requests의 이름은 다음과 같이 명명한다. 한글로 작성한다.
 ```
-[FEAT] Some feature add and problem solve (#3)
+[#49] 결제시스템 develop 및 결제완료 조회
 ```
 ## 커밋 메시지
 
@@ -43,9 +43,6 @@ feat : add some (#3)
 | fix      | 기능에 대한 버그 수정                         |
 | build    | 빌드 관련 수정                               |
 | chore    | 패키지 매니저 수정, 그 외 기타 수정 ex) .gitignore |
-| ci       | CI 관련 설정 수정                             |
 | docs     | 문서(주석) 수정                              |
-| style    | 코드 스타일, 포맷팅에 대한 수정               |
 | refactor | 기능의 변화가 아닌 코드 리팩터링 ex) 변수 이름 변경 |
 | test     | 테스트 코드 추가/수정                         |
-| release  | 버전 릴리즈                                  |
