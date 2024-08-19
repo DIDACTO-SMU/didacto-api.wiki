@@ -7,9 +7,7 @@
 [FEAT] Some feature add and problem solve
 ```
 
-4. 브랜치의 이름은 아래의 규칙을 따르며 생성한 이슈 번호를 포함시킨다. 영어로 작성한다.
-type/Issue Number-Issue Keyword
-example
+4. 브랜치의 이름은 다음 규칙을 따르며 생성한 이슈 번호를 포함시킨다. 영어로 작성한다. `type/Issue Number-Issue Keyword`
 ```
 feature/16
 fix/45-lecture-delete
